@@ -3,7 +3,10 @@ import './App.css'
 function App() {
 
   return (
-    <h1>This is Rajesh Pradhan</h1>
+    <>
+      <h1>This is a new React Learning</h1>
+      <p>Let's learn React together!</p>
+    </>
   )
 }
 
